@@ -410,7 +410,8 @@ const EVENTS = [
   { tint: "#791526", name: "Barat Welcome &amp; Dinner", type: "THE WEDDING EVENING", date: "3 Jan 2027", time: "7:00 PM Onwards", note: "Welcome for Dinner Before Sunset", where: "Amritam Palace Garden",
     theme: "Whatever you like", idea: "Your absolute best", sw: [["Any colour","conic-gradient(#e5383b,#f4a259,#f6cd5c,#84a98c,#5e87c0,#9b7ad1,#d9738b,#e5383b)"]] }
 ];
-$("#evList").innerHTML = EVENTS.map(e => `<article class="card evc reveal" style="--tint:${e.tint}">
+const SHOW = null; /* which events this invite lists: null = all, or a list of positions */
+$("#evList").innerHTML = EVENTS.filter((e, i) => !SHOW || SHOW.includes(i)).map(e => `<article class="card evc reveal" style="--tint:${e.tint}">
   <h3>${e.name}</h3><p class="type">${e.type}</p>${e.note ? `<p class="note">${e.note}</p>` : ""}
   <div class="det"><div><p class="when">${e.date}</p><p class="v">${e.time}</p></div><div><p class="k">Venue</p><p class="v">${e.where}</p></div></div>
   <div class="dress"><p class="k">DRESS CODE</p><p class="th">${e.theme}</p><p class="idea">${e.idea}</p>
