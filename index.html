@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mudra & Lakshay · Wedding Invitation</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="description" content="With the blessings of our elders, you are invited to the wedding celebrations of Mudra & Lakshay · 2 & 3 Jan 2027 · Amritam Palace, Jodhpur.">
+<meta property="og:title" content="Mudra & Lakshay · Wedding Invitation">
+<meta property="og:description" content="You are invited to the wedding celebrations of Mudra & Lakshay · 2 & 3 Jan 2027 · Amritam Palace, Jodhpur.">
+<meta property="og:image" content="https://mudrasurana.github.io/mudralakshay-invitation/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mudrasurana.github.io/mudralakshay-invitation/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="thumb.jpg">
+<meta name="claude:search" content="A wedding invitation web page that opens on a close-up of a cream lace envelope with a red wax seal stamped ॐ; tapping it lifts the flap in a burst of golden light. Inside, on a light ivory page with red rose petals that shower as you scroll, it shows the formal invitation, a scratch-the-hearts save-the-date with a countdown, a photo carousel, the events with dress codes, the venue and the family's greetings. Maroon script headings, Cinzel capitals and Cormorant serif text with soft gold-bordered cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, warm, traditional; the card's own wording.
+   IDEA: a sealed lace envelope opened by hand; inside, the printed card on ivory paper while rose petals fall.
+   PICTURE: close-up cream lace envelope with a red ॐ wax seal; inside, the framed monogram on ivory.
+   COLOUR and TYPE: ivory, deep maroon, crimson, soft gold; Great Vibes headings, Cinzel capitals, Cormorant Garamond text.
+   LAYOUT: one centred phone-width column (max 520px); each section a Cinzel label, a script heading, then white gold-edged cards. */
+:root{color-scheme:light;--bg:#faf7f5;--bg2:#fcf8f2;--bg3:#faf6f0;--ink:#3d0f17;--body:rgba(61,15,23,.85);--head:#791526;--name:#b62039;--deep:#5c0f14;--rose:#be123c;--hash:rgba(159,18,57,.85);--gl:#8b6b3e;--goldb:rgba(212,175,55,.35);--pink:#ecc6cc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:clip}
+body.locked{overflow:hidden}
+.wrap{max-width:520px;margin:0 auto;position:relative;z-index:2}
+.sec{padding:68px 20px}
+.sec.a{background:var(--bg2)}.sec.b{background:var(--bg3)}
+.label{display:block;font:400 12px/1.5 "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase;color:var(--head);margin:0 0 2px}
+.heading{font:400 clamp(48px,14vw,60px)/1.15 "Great Vibes",cursive;color:var(--head);margin:0;white-space:nowrap}
+.sub{font-style:italic;font-size:17px;color:var(--body);margin:8px 0 0}
+.flor{color:var(--head);font-size:20px;line-height:1;margin:8px 0 0;opacity:.8}
+.card{background:rgba(255,255,255,.65);border:1px solid var(--goldb);border-radius:24px;position:relative;box-shadow:0 10px 32px rgba(92,15,20,.05),inset 0 1px 0 rgba(255,255,255,.8)}
+.cap{font:600 12px/1.5 "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase;color:var(--head)}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 28px;border-radius:999px;border:1px solid rgba(212,175,55,.6);background:var(--head);color:#fff;font:600 13px/1 "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;box-shadow:0 8px 22px rgba(121,21,38,.22)}
+button:focus-visible,a:focus-visible{outline:2px solid #d4af37;outline-offset:4px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body class="locked">
+
+<!-- ============ ENVELOPE (tap to open) ============ -->
+<style>
+.gate{position:fixed;inset:0;z-index:70;overflow:hidden;background:radial-gradient(80% 70% at 50% 45%,#fbf3ee,#efe2d8);transition:opacity 1.1s ease}
+.envbox{position:absolute;perspective:1400px;background:#eee3cf}
+.envbox.boxed{border-radius:10px;box-shadow:0 30px 60px rgba(92,15,20,.18),0 6px 14px rgba(92,15,20,.1)}
+.gate.gone{opacity:0;pointer-events:none}
+.gate svg.layer{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.glow{position:absolute;inset:0;opacity:0;background:radial-gradient(60% 45% at 50% 50%,#fffbe8 0%,#ffe6a3 30%,rgba(255,196,96,.55) 55%,rgba(255,180,80,0) 80%);transition:opacity 1.2s ease .35s}
+.flapwrap{position:absolute;left:0;top:0;width:100%;transform-origin:50% 0;z-index:2;transition:transform 1.4s cubic-bezier(.55,0,.25,1) .3s;filter:drop-shadow(0 10px 10px rgba(80,55,20,.28))}
+.flapwrap svg{display:block;width:100%;height:100%}
+.flapwrap.bot{top:auto;bottom:0;transform-origin:50% 100%;filter:drop-shadow(0 -8px 10px rgba(80,55,20,.22));z-index:1}
+.seal{position:absolute;width:var(--seal,150px);aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;background:none;cursor:pointer;border-radius:50%;z-index:3;filter:drop-shadow(0 8px 10px rgba(50,8,10,.45)) drop-shadow(0 2px 2px rgba(50,8,10,.5));transition:transform .6s cubic-bezier(.5,-.5,.5,1),opacity .6s}
+.seal svg{width:100%;height:100%;display:block}
+.gate-h,.open-btn{position:absolute;left:50%;transform:translateX(-50%);z-index:4;transition:opacity .4s}
+.gate-h{margin:0;white-space:nowrap;font:600 clamp(28px,8.4vw,36px)/1.1 "Cinzel",serif;letter-spacing:.15em;color:var(--head);text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.open-btn{white-space:nowrap;min-height:48px;margin:0;padding:0 30px;border-radius:999px;border:1px solid rgba(212,175,55,.7);background:var(--head);color:#fff;font:600 14px/1 "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase;cursor:pointer;box-shadow:0 6px 20px rgba(92,15,20,.3);animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{0%,100%{box-shadow:0 6px 20px rgba(92,15,20,.3),0 0 0 0 rgba(121,21,38,.25)}50%{box-shadow:0 6px 20px rgba(92,15,20,.3),0 0 0 9px rgba(121,21,38,0)}}
+.gate.opening .seal{transform:translate(-50%,-50%) scale(1.12);opacity:0}
+.gate.opening .gate-h,.gate.opening .open-btn{opacity:0;pointer-events:none}
+.gate.opening .flapwrap{transform:rotateX(-172deg)}
+.gate.opening .flapwrap.bot{transform:rotateX(172deg)}
+.gate.opening .glow{opacity:1}
+.flash{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 38%,#fff 0%,#fff4cf 30%,rgba(255,214,130,.85) 60%,rgba(255,190,90,.6) 100%)}
+.flash.go{animation:flash 1.9s ease-out forwards}
+@keyframes flash{0%{opacity:0}35%{opacity:1}55%{opacity:1}100%{opacity:0}}
+</style>
+<div class="gate" id="gate">
+  <div class="envbox" id="envBox">
+  <svg class="layer" id="envBody" aria-hidden="true"></svg>
+  <div class="glow"></div>
+  <div class="flapwrap bot" id="flapBotWrap"><svg id="envFlapBot" aria-hidden="true"></svg></div>
+  <div class="flapwrap" id="flapWrap"><svg id="envFlap" aria-hidden="true"></svg></div>
+  <button class="seal" id="seal" type="button" aria-label="Open the invitation">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <defs>
+        <filter id="waxEdge" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+        <filter id="waxGrain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+        <filter id="emboss"><feDropShadow dx="1" dy="2" stdDeviation="1" flood-color="#2a0306" flood-opacity=".9"/><feDropShadow dx="-.6" dy="-.8" stdDeviation=".4" flood-color="#ffd9a0" flood-opacity=".35"/></filter>
+        <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+        <radialGradient id="waxG" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#c92b35"/><stop offset=".5" stop-color="#8f121c"/><stop offset="1" stop-color="#4a060c"/></radialGradient>
+        <radialGradient id="waxIn" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#7e0f18"/><stop offset="1" stop-color="#5a0910"/></radialGradient>
+        <linearGradient id="omGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".35" stop-color="#e3b65a"/><stop offset=".6" stop-color="#b9842c"/><stop offset=".8" stop-color="#f2d58a"/><stop offset="1" stop-color="#9b6a1f"/></linearGradient>
+      </defs>
+      <g filter="url(#waxEdge)">
+        <circle cx="100" cy="100" r="84" fill="url(#waxG)"/>
+        <ellipse cx="38" cy="148" rx="16" ry="11" fill="#7d0f18"/><ellipse cx="166" cy="66" rx="12" ry="9" fill="#a3182a"/><ellipse cx="150" cy="160" rx="10" ry="8" fill="#6a0b13"/>
+      </g>
+      <circle cx="100" cy="100" r="84" fill="#000" filter="url(#waxGrain)"/>
+      <circle cx="100" cy="100" r="66" fill="none" stroke="#3d0409" stroke-width="5" opacity=".55"/>
+      <circle cx="100" cy="100" r="64" fill="url(#waxIn)"/>
+      <circle cx="100" cy="100" r="68.5" fill="none" stroke="#e8606a" stroke-width="1.4" opacity=".35"/>
+      <circle cx="100" cy="100" r="58" fill="none" stroke="url(#omGold)" stroke-width="1.6" opacity=".9"/>
+      <text x="100" y="131" text-anchor="middle" font-family="Tiro Devanagari Hindi, serif" font-size="88" fill="url(#omGold)" filter="url(#emboss)">ॐ</text>
+      <ellipse cx="70" cy="58" rx="26" ry="12" fill="#fff" opacity=".2" transform="rotate(-32 70 58)" filter="url(#soft)"/>
+    </svg>
+  </button>
+  <h1 class="gate-h" id="gateH">You're Invited</h1>
+  <button class="open-btn" id="openBtn" type="button">Tap to open</button>
+  </div>
+</div>
+<div class="flash" id="flash"></div>
+
+<!-- rose petals + music button -->
+<style>
+#bokeh{display:none}
+#petals{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+.music{position:fixed;top:14px;right:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid var(--goldb);background:rgba(255,255,255,.85);backdrop-filter:blur(6px);color:var(--head);display:none;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(92,15,20,.12)}
+.music.show{display:grid}
+.music svg{width:21px;height:21px}
+.music .off{display:none}.music[aria-pressed=false] .on{display:none}.music[aria-pressed=false] .off{display:block}
+</style>
+<canvas id="bokeh" aria-hidden="true"></canvas>
+<canvas id="petals" aria-hidden="true"></canvas>
+<button class="music" id="musicBtn" type="button" aria-pressed="true" aria-label="Music on. Tap to mute.">
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+  <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/></svg>
+</button>
+
+<main class="wrap" id="main">
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 20px 40px;background:radial-gradient(90% 55% at 50% 0,#fbeef0 0,transparent 70%),var(--bg)}
+.hero .invoke{font:400 18px "Tiro Devanagari Hindi",serif;color:var(--head);margin:0 0 4px}
+.hero .shloka{font:italic 400 15px/1.6 "Cormorant Garamond",serif;color:var(--body);margin:0 0 18px}
+.frame{width:min(68vw,270px);margin:18px auto 0;padding:7px;border-radius:200px 200px 22px 22px;background:linear-gradient(145deg,#f3dc98,#c29a45 45%,#f1d896 70%,#a8802f);box-shadow:0 18px 38px rgba(92,15,20,.14)}
+.frame img{display:block;width:100%;height:auto;border-radius:193px 193px 16px 16px;aspect-ratio:720/665;object-fit:cover}
+.names{margin:24px 0 0;display:grid;justify-items:center}
+.names .n{font:400 clamp(60px,18vw,72px)/1.1 "Great Vibes",cursive;color:var(--name)}
+.amp{display:flex;align-items:center;gap:14px;color:var(--gl);font:400 14px "Cinzel",serif;letter-spacing:.15em;margin:0}
+.amp::before,.amp::after{content:"";width:46px;height:1px;background:linear-gradient(90deg,transparent,#c9a54a)}
+.amp::after{transform:scaleX(-1)}
+.hdate{margin:20px 0 0;font:700 clamp(19px,5.6vw,24px)/1.4 "Cinzel",serif;letter-spacing:.15em;color:var(--head)}
+.hplace{margin:4px 0 0;font:400 12px "Cinzel",serif;letter-spacing:.2em;color:var(--gl)}
+.cue{margin-top:40px;display:grid;justify-items:center;gap:4px;color:var(--head);text-decoration:none;font:600 11px "Cinzel",serif;letter-spacing:.2em;text-transform:uppercase}
+.cue svg{width:22px;height:22px;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+</style>
+<section class="hero" aria-label="Wedding invitation">
+  <p class="invoke">॥ श्री गणेशाय नमः ॥</p>
+  <span class="label">Wedding Invitation</span>
+  <div class="frame"><img src="logo-card.jpg" alt="Mudra and Lakshay monogram: M and ल with a peacock and a chhatri" width="720" height="665"></div>
+  <div class="names"><span class="n">Mudra</span><span class="amp">&amp;</span><span class="n">Lakshay</span></div>
+  <p class="hplace">Jodhpur</p>
+  <a class="cue" href="#invite">Scroll Down<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></a>
+</section>
+
+<!-- ============ INVITATION (card page 2) ============ -->
+<style>
+.inv{padding:34px 22px 36px}
+.inv p{margin:0;text-wrap:balance}
+.inv .g{font:400 19px "Tiro Devanagari Hindi",serif;color:var(--head);margin-bottom:14px}
+.inv .hosts{font:700 20px/1.35 "Cormorant Garamond",serif;letter-spacing:.5px;color:var(--deep)}
+.inv .lead{font-style:italic;color:var(--body);margin-top:8px}
+.inv .nm{display:block;font:400 clamp(60px,17vw,72px)/1.15 "Great Vibes",cursive;color:var(--name);margin-top:14px}
+.inv .par{font:italic 600 16px "Cormorant Garamond",serif;letter-spacing:.4px;color:var(--deep)}
+.inv .wth{font:400 13px "Cinzel",serif;letter-spacing:.15em;color:var(--gl);margin-top:10px}
+.inv .on{font:400 13px "Cinzel",serif;letter-spacing:.15em;color:var(--gl);margin-top:20px}
+.inv .dt{font:700 clamp(17px,5vw,20px)/1.5 "Cinzel",serif;letter-spacing:.12em;color:var(--head)}
+.inv .ev{white-space:nowrap;font:400 clamp(34px,10vw,40px)/1.2 "Great Vibes",cursive;color:var(--deep);margin-top:14px}
+.inv .tm{font:600 16px "Cormorant Garamond",serif;color:var(--deep)}
+.inv .lbl{font:700 11px "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gl);margin-top:16px}
+.inv .vn{font:600 19px "Cormorant Garamond",serif;color:var(--deep)}
+.inv .note{font-style:italic;color:var(--body)}
+.div{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px 0 0;color:#c9a54a}
+.div::before,.div::after{content:"";width:60px;height:1px;background:linear-gradient(90deg,transparent,#c9a54a)}
+.div::after{transform:scaleX(-1)}
+</style>
+<section class="sec a" id="invite" aria-label="Invitation">
+  <div class="card inv reveal">
+    <p class="g">॥ श्री गणेशाय नमः ॥</p>
+    <p class="hosts">Smt. Gyan Kanwar &amp; Shri Manmal Surana</p>
+    <p class="lead">Request the pleasure of your presence at<br>The Wedding Celebration of their Grand Daughter</p>
+    <span class="nm">Mudra</span>
+    <p class="par">(D/o. Mrs. Sarita - Mr. Virendra Surana)</p>
+    <p class="wth">WITH</p>
+    <span class="nm" style="margin-top:2px">Lakshay</span>
+    <p class="par">(S/o. Mrs. Natasha - Mr. Jagdish Ji Nagpal)</p>
+    <p class="on">ON</p>
+    <p class="dt">3 Jan 2027</p>
+    <p class="ev">Barat Welcome &amp; Dinner</p>
+    <p class="tm">7:00 PM Onwards</p>
+    <div class="div">❀</div>
+    <p class="lbl">Venue</p>
+    <p class="vn">Amritam Palace Garden</p>
+    <p class="note">Welcome for Dinner Before Sunset</p>
+  </div>
+</section>
+
+<!-- ============ SAVE THE DATE (scratch) + COUNTDOWN ============ -->
+<style>
+.hearts{display:flex;justify-content:center;gap:14px;margin:28px 0 6px}
+.heart{position:relative;width:100px;height:92px;user-select:none;-webkit-user-select:none;clip-path:path("M50 90C22 70 2 54 2 30 2 15 13 3 28 3c10 0 17 5 22 13C55 8 62 3 72 3c15 0 26 12 26 27 0 24-20 40-48 60z")}
+@media (max-width:370px){.heart{zoom:.88}}
+.heart .val{position:absolute;inset:0;display:grid;place-content:center;padding-bottom:12px;background:radial-gradient(circle at 50% 30%,#fff,#fbe9ec)}
+.heart .val small{font:700 10px "Cinzel",serif;letter-spacing:.15em;color:var(--gl)}
+.heart .val b{font:700 26px/1.1 "Cinzel",serif;color:var(--head)}
+.heart canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .7s}
+.heart canvas.done{opacity:0;pointer-events:none}
+.cdt{font:600 15px "Cinzel",serif;letter-spacing:.15em;color:var(--head);margin:34px 0 0}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:400px;margin:14px auto 0}
+.cd div{background:#fff;border:1px solid var(--pink);border-radius:20px;padding:16px 4px 12px;box-shadow:0 8px 22px rgba(92,15,20,.05)}
+.cd b{display:block;font:700 clamp(26px,8vw,34px)/1 "Cinzel",serif;color:var(--head)}
+.cd span{font:600 10px "Cinzel",serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gl)}
+.journey{font-style:italic;font-size:18px;color:var(--body);margin:22px 0 0}
+</style>
+<section class="sec" aria-label="Save the date">
+  <div class="reveal"><span class="label">Celebration Timeline</span><h2 class="heading">Save The Date</h2><p class="flor">❀</p><p class="sub">Scratch the hearts to reveal</p></div>
+  <div class="hearts">
+    <div class="heart"><div class="val"><small>DAY</small><b>3</b></div><canvas></canvas></div>
+    <div class="heart"><div class="val"><small>MONTH</small><b>JAN</b></div><canvas></canvas></div>
+    <div class="heart"><div class="val"><small>YEAR</small><b>2027</b></div><canvas></canvas></div>
+  </div>
+  <p class="cdt reveal">Countdown to the Big Day</p>
+  <div class="cd reveal"><div><b id="cdD">--</b><span>Days</span></div><div><b id="cdH">--</b><span>Hours</span></div><div><b id="cdM">--</b><span>Minutes</span></div><div><b id="cdS">--</b><span>Seconds</span></div></div>
+  <p class="journey" id="journey">The start of a beautiful journey…</p>
+</section>
+
+<!-- ============ PHOTOS ============ -->
+<style>
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:26px -20px 0}
+.car::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;padding:0 20px}
+.ph{position:relative;aspect-ratio:3/4;border-radius:24px;overflow:hidden;background:#f3e9e4;border:1px solid var(--goldb);box-shadow:0 14px 34px rgba(92,15,20,.12)}
+.ph .bg{position:absolute;inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;filter:blur(20px) brightness(1.05) saturate(.8);opacity:.8}
+.ph .fg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 7s ease}
+.slide.cur .fg{transform:scale(1.06)}
+.ph .empty{display:grid;place-content:center;height:100%;padding:20px;background:#fff}
+.gnav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:18px}
+.gnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--goldb);background:#fff;color:var(--head);font:22px/1 "Cormorant Garamond",serif;cursor:pointer}
+.gnav span{font:600 12px "Cinzel",serif;letter-spacing:.15em;color:var(--gl);min-width:70px}
+</style>
+<section class="sec b" aria-label="Photos">
+  <div class="reveal"><span class="label">A Glimpse of Us</span><h2 class="heading">Our Moments</h2><p class="flor">❀</p></div>
+  <div class="car reveal" id="car" tabindex="0" aria-label="Photo carousel"></div>
+  <div class="gnav"><button type="button" id="prev" aria-label="Previous photo">‹</button><span id="galCount">1 / 5</span><button type="button" id="next" aria-label="Next photo">›</button></div>
+</section>
+
+<!-- ============ EVENTS + DRESS CODE ============ -->
+<style>
+.top{font:400 13px "Cinzel",serif;letter-spacing:.15em;color:var(--gl);margin:14px 0 0}
+.evs{display:grid;gap:22px;margin-top:28px}
+.evc{padding:30px 20px 24px;overflow:hidden}
+.evc::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--tint);opacity:.75}
+.evc h3{font:400 clamp(40px,12vw,48px)/1.15 "Great Vibes",cursive;color:var(--deep);margin:0;white-space:nowrap}
+.evc .type{font:600 13px "Cinzel",serif;letter-spacing:.15em;color:var(--head);margin:2px 0 0}
+.evc .note{font-style:italic;color:var(--body);margin:8px 0 0}
+.det{display:grid;gap:10px;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--goldb)}
+.det p{margin:0}
+.det .when{font:700 16px/1.5 "Cinzel",serif;letter-spacing:.1em;color:var(--head)}
+.det .k{font:700 11px "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gl)}
+.det .v{font:600 16.5px/1.45 "Cormorant Garamond",serif;color:var(--deep)}
+.dress{margin:18px 0 0;padding:16px 14px 14px;border-radius:18px;background:#fff;border:1px solid var(--pink)}
+.dress p{margin:0}
+.dress .k{font:700 11px "Cinzel",serif;letter-spacing:.15em;color:var(--gl)}
+.dress .th{font:400 26px/1.25 "Great Vibes",cursive;color:var(--rose);margin-top:2px}
+.dress .idea{font-style:italic;font-size:16px;color:var(--body);text-wrap:balance}
+.sw{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px}
+.sw li{display:inline-flex;align-items:center;gap:7px;font-size:15px;color:var(--deep)}
+.sw i{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.sw.shine i{background-size:200% 200%!important;animation:shine 2.6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0 0}50%{background-position:100% 100%}}
+</style>
+<section class="sec a" aria-label="Events and dress code">
+  <div class="reveal"><span class="label">Sacred Celebrations</span><h2 class="heading">Events Schedule</h2><p class="flor">❀</p><p class="top">2 &amp; 3 Jan 2027 · Jodhpur</p></div>
+  <div class="evs" id="evList"></div>
+</section>
+
+<!-- ============ VENUE ============ -->
+<style>
+.ven{padding:30px 22px 30px}
+.ven .name{font:400 clamp(38px,11vw,44px)/1.2 "Great Vibes",cursive;color:var(--deep);margin:0}
+.ven .addr{margin:6px auto 0;max-width:30ch;font-size:18px;color:var(--body)}
+.spots{display:grid;gap:8px;margin:18px 0 24px}
+.spots p{margin:0;font-size:16px;color:var(--deep)}
+.spots b{font:700 11px "Cinzel",serif;letter-spacing:.15em;color:var(--gl);margin-right:6px}
+</style>
+<section class="sec" aria-label="Venue">
+  <div class="reveal"><span class="label">Wedding Venue</span><h2 class="heading">Join Us At</h2><p class="flor">❀</p></div>
+  <div class="card ven reveal" style="margin-top:24px">
+    <p class="name">Amritam Palace</p>
+    <p class="addr">Jaisalmer By-Pass Road,<br>Near Dali Bai Circle, Jodhpur</p>
+    <div class="spots"><p><b>GARDEN</b>Sangeet, Barat Welcome &amp; Dinner</p><p><b>COURTYARD</b>Haldi, Battisi &amp; Mayra</p></div>
+    <a class="pill" href="https://www.google.com/maps/search/?api=1&query=Amritam+Palace+Garden+Jaisalmer+By-Pass+Road+Jodhpur" target="_blank" rel="noopener">Get Directions</a>
+  </div>
+</section>
+
+<!-- ============ FAMILY (card page 6) ============ -->
+<style>
+.fam{padding:28px 20px 30px}
+.fam h4{font:600 13px "Cinzel",serif;letter-spacing:.15em;text-transform:uppercase;color:var(--head);margin:24px 0 6px}
+.fam p{margin:0;line-height:1.65;font-size:17px;color:var(--deep);text-wrap:balance}
+</style>
+<section class="sec b" aria-label="Family">
+  <div class="reveal"><span class="label">With Love From</span><h2 class="heading">Our Families</h2><p class="flor">❀</p></div>
+  <div class="card fam reveal" style="margin-top:24px" id="famList"></div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<style>
+.close{padding:56px 20px 90px;background:radial-gradient(90% 60% at 50% 100%,#fbeef0 0,transparent 70%),var(--bg)}
+.close .frame{width:min(50vw,190px)}
+.close .msg{font-style:italic;font-size:21px;color:var(--body);margin:20px auto 0;max-width:22ch}
+.close .foot{margin:20px 0 0;font:400 12px/1.8 "Cinzel",serif;letter-spacing:.15em;color:var(--head)}
+</style>
+<section class="close" aria-label="Closing">
+  <div class="frame reveal"><img src="logo-card.jpg" alt="" width="720" height="665" loading="lazy"></div>
+  <div class="names"><span class="n">Mudra</span><span class="amp">&amp;</span><span class="n">Lakshay</span></div>
+  <p class="msg">Your presence is extremely important for us.</p>
+  <p class="foot">3 Jan 2027 · Amritam Palace, Jodhpur</p>
+</section>
+</main>
+
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const DPR = Math.min(2, devicePixelRatio || 1);
+
+/* ---------- envelope drawn to the screen's size ---------- */
+const LACE = `<pattern id="lace" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="4.2" fill="none" stroke="#fff" stroke-width="1.3"/><circle cx="10" cy="10" r="1.3" fill="#fff"/><circle cx="0" cy="0" r="2.2" fill="#fff"/><circle cx="20" cy="0" r="2.2" fill="#fff"/><circle cx="0" cy="20" r="2.2" fill="#fff"/><circle cx="20" cy="20" r="2.2" fill="#fff"/><path d="M10 0v5M10 15v5M0 10h5M15 10h5" stroke="#fff" stroke-width=".8"/></pattern>
+<filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="11"/><feColorMatrix values="0 0 0 0 .45  0 0 0 0 .36  0 0 0 0 .24  0 0 0 .09 0"/></filter>
+<filter id="fibre" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .06" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .4  0 0 0 0 .28  0 0 0 .07 0"/></filter>`;
+function laceEdge(d, offY){
+  return `<path d="${d}" fill="none" stroke="url(#lace)" stroke-width="34" opacity=".82"/>
+  <path d="${d}" transform="translate(0 ${offY})" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 15" opacity=".95"/>
+  <path d="${d}" transform="translate(0 ${offY - 6})" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 3" opacity=".85"/>
+  <path d="${d}" transform="translate(0 -17)" fill="none" stroke="#fff" stroke-width="1" opacity=".7"/>`;
+}
+function drawEnvelope(){
+  const VW = innerWidth, VH = innerHeight, box = $("#envBox");
+  let W = VW, H = VH, L = 0, T = 0, boxed = VW > 760;
+  if (boxed) { W = Math.min(820, VW * .8); H = W * .66; if (H > VH * .74) { H = VH * .74; W = H / .66; } L = (VW - W) / 2; T = (VH - H) / 2; }
+  W = Math.round(W); H = Math.round(H);
+  Object.assign(box.style, { left: L + "px", top: T + "px", width: W + "px", height: H + "px" });
+  box.classList.toggle("boxed", boxed);
+  const cx = W / 2, tip = Math.round(H * (boxed ? .54 : .48)), low = Math.round(H * (boxed ? .6 : .56));
+  const seal = Math.round(Math.min(boxed ? H * .34 : W * .4, 180));
+  box.style.setProperty("--seal", seal + "px");
+  $("#envBody").setAttribute("viewBox", `0 0 ${W} ${H}`);
+  $("#envBody").innerHTML = `<defs>${LACE}<linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6d8bf"/><stop offset="1" stop-color="#efe4d0"/></linearGradient></defs>
+    <rect width="${W}" height="${H}" fill="url(#bodyG)"/>
+    <path d="M0 0L${cx} ${low}L0 ${H}Z" fill="#efe5d2"/><path d="M${W} 0L${cx} ${low}L${W} ${H}Z" fill="#ece1cc"/>
+    <rect width="${W}" height="${H}" filter="url(#paper)"/><rect width="${W}" height="${H}" filter="url(#fibre)"/>`;
+  /* top flap */
+  $("#flapWrap").style.height = (tip + 40) + "px";
+  $("#envFlap").setAttribute("viewBox", `0 0 ${W} ${tip + 40}`);
+  $("#envFlap").innerHTML = `<defs><linearGradient id="flapG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f1e4"/><stop offset=".8" stop-color="#efe3cc"/><stop offset="1" stop-color="#e6d6b9"/></linearGradient><clipPath id="flapC"><path d="M0 0H${W}L${cx} ${tip}Z"/></clipPath></defs>
+    <path d="M0 0H${W}L${cx} ${tip}Z" fill="url(#flapG)"/>
+    <g clip-path="url(#flapC)"><rect width="${W}" height="${tip}" filter="url(#paper)"/><rect width="${W}" height="${tip}" filter="url(#fibre)"/></g>
+    ${laceEdge(`M-10 -8L${cx} ${tip - 8}L${W + 10} -8`, 17)}`;
+  /* bottom flap */
+  const bh = H - low + 40, ap = 40;
+  $("#flapBotWrap").style.height = bh + "px";
+  $("#envFlapBot").setAttribute("viewBox", `0 0 ${W} ${bh}`);
+  $("#envFlapBot").innerHTML = `<defs><linearGradient id="lowG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6eedf"/><stop offset="1" stop-color="#ece0c9"/></linearGradient><clipPath id="botC"><path d="M0 ${bh}L${cx} ${ap}L${W} ${bh}Z"/></clipPath></defs>
+    <path d="M0 ${bh}L${cx} ${ap}L${W} ${bh}Z" fill="url(#lowG)"/>
+    <g clip-path="url(#botC)"><rect width="${W}" height="${bh}" filter="url(#paper)"/><rect width="${W}" height="${bh}" filter="url(#fibre)"/></g>
+    <path d="M0 ${bh}L${cx} ${ap}L${W} ${bh}" fill="none" stroke="rgba(110,80,40,.22)" stroke-width="1.4"/>
+    ${laceEdge(`M-10 ${bh + 8}L${cx} ${ap + 8}L${W + 10} ${bh + 8}`, 18)}`;
+  /* seal, heading, button */
+  const s = $("#seal"); s.style.left = cx + "px"; s.style.top = tip + "px";
+  const hdr = $("#gateH"); hdr.style.top = Math.max(18, tip - seal / 2 - (boxed ? 62 : 78)) + "px";
+  $("#openBtn").style.top = (tip + seal / 2 + 22) + "px";
+}
+drawEnvelope();
+addEventListener("resize", () => { if (!$("#gate").hidden) drawEnvelope(); });
+
+/* ---------- photos (12th is a placeholder) ---------- */
+const PHOTOS = [["p04","38% 50%"],["p03","50% 40%"],["p05","50% 50%"],["p06","50% 62%"],["p08","50% 50%"]];
+$("#car").innerHTML = PHOTOS.map(([p, pos], i) => `<div class="slide${i ? "" : " cur"}" role="group" aria-label="Photo ${i + 1} of ${PHOTOS.length}"><div class="ph"><img class="fg" src="photos/${p}.jpg" alt="Mudra and Lakshay" style="object-position:${pos}" loading="${i < 2 ? "eager" : "lazy"}"></div></div>`).join("");
+const car = $("#car");
+let cur = 0, auto = null;
+const go = i => { cur = (i + PHOTOS.length) % PHOTOS.length; car.scrollTo({ left: car.children[cur].offsetLeft - car.offsetLeft, behavior: "smooth" }); };
+car.addEventListener("scroll", () => {
+  cur = Math.round(car.scrollLeft / car.clientWidth);
+  $("#galCount").textContent = `${cur + 1} / ${PHOTOS.length}`;
+  [...car.children].forEach((s, k) => s.classList.toggle("cur", k === cur));
+}, { passive: true });
+const startAuto = () => { if (reduced) return; clearInterval(auto); auto = setInterval(() => go(cur + 1), 4200); };
+const stopAuto = () => clearInterval(auto);
+$("#prev").addEventListener("click", () => { go(cur - 1); startAuto(); });
+$("#next").addEventListener("click", () => { go(cur + 1); startAuto(); });
+car.addEventListener("pointerdown", stopAuto);
+car.addEventListener("touchstart", stopAuto, { passive: true });
+car.addEventListener("keydown", e => { if (e.key === "ArrowLeft") { e.preventDefault(); go(cur - 1); } if (e.key === "ArrowRight") { e.preventDefault(); go(cur + 1); } });
+const carObs = new IntersectionObserver(es => es.forEach(x => x.isIntersecting ? startAuto() : stopAuto()), { threshold: .4 });
+carObs.observe(car);
+
+/* ---------- events: timings from the card, dress code from the wardrobe planner ---------- */
+const TRAD = [["Red","#c8323c"],["Mustard","#d9a227"],["Green","#2f7d4f"],["Rani pink","#d94c8a"],["Orange","#e8742a"]];
+const EVENTS = [
+  { tint: "#e8b84a", name: "Sunflower Haldi", type: "HALDI CEREMONY", date: "2 Jan 2027", time: "11:00 AM · Followed by Lunch", where: "Amritam Palace Courtyard",
+    theme: "Pastels, except blue", idea: "A pastel outfit (anything but blue)", sw: [["Peach","#f7cdb5"],["Mint","#cfe8d4"],["Lilac","#ddd0ee"],["Butter","#f8e7a6"],["Blush","#f5c9d3"]] },
+  { tint: "#7a3fa0", name: "Sangeet", type: "SANGEET NIGHT", date: "2 Jan 2027", time: "7:00 PM Onwards", note: "Welcome for Dinner Before Sunset", where: "Amritam Palace Garden",
+    theme: "Glittery", idea: "Your loudest outfit, and shoes you can dance in", shine: true,
+    sw: [["Gold","linear-gradient(135deg,#fbe7a1,#d4a53a 55%,#fff1c2)"],["Silver","linear-gradient(135deg,#fafafa,#a9aab2 55%,#eeeeef)"],["Rose gold","linear-gradient(135deg,#f8d3c6,#c98270 55%,#f6d9cf)"],["Sequin black","linear-gradient(135deg,#6b6b70,#141416 55%,#4a4a4f)"]] },
+  { tint: "#c8323c", name: "Battisi &amp; Mayra", type: "BATTISI · MAYRA", date: "3 Jan 2027", time: "Battisi · 9:30 AM<br>Mayra · 11:00 AM · Followed by Lunch", where: "Amritam Palace Courtyard",
+    theme: "Traditional colours", idea: "Your favourite ethnic outfit", sw: TRAD },
+  { tint: "#791526", name: "Barat Welcome &amp; Dinner", type: "THE WEDDING EVENING", date: "3 Jan 2027", time: "7:00 PM Onwards", note: "Welcome for Dinner Before Sunset", where: "Amritam Palace Garden",
+    theme: "Whatever you like", idea: "Your absolute best", sw: [["Any colour","conic-gradient(#e5383b,#f4a259,#f6cd5c,#84a98c,#5e87c0,#9b7ad1,#d9738b,#e5383b)"]] }
+];
+$("#evList").innerHTML = EVENTS.map(e => `<article class="card evc reveal" style="--tint:${e.tint}">
+  <h3>${e.name}</h3><p class="type">${e.type}</p>${e.note ? `<p class="note">${e.note}</p>` : ""}
+  <div class="det"><div><p class="when">${e.date}</p><p class="v">${e.time}</p></div><div><p class="k">Venue</p><p class="v">${e.where}</p></div></div>
+  <div class="dress"><p class="k">DRESS CODE</p><p class="th">${e.theme}</p><p class="idea">${e.idea}</p>
+  <ul class="sw${e.shine ? " shine" : ""}">${e.sw.map(([n, c]) => `<li><i style="background:${c}"></i>${n}</li>`).join("")}</ul></div></article>`).join("");
+
+/* ---------- family, as on the card ---------- */
+const FAMILY = [
+  ["Special Request", ["Deepali - Surender Surana", "Rekha - Mahesh Sa Abani"]],
+  ["Heartiest Welcome", ["Preet Surana"]],
+  ["Best Compliments", ["Shakuntala - Mahendra | Sangeeta - Rakesh", "Shilpa - Nitin | Asmita - Nikhil", "Rishab &amp; Surana Family"]],
+  ["Maternals", ["Late Shanti Devi - Sumermal Sa Bhansali", "Ritu - Sunil Sa Bhansali", "Gunjan - Ronak Sa Bhansali", "Surbhi - Rohan Sa Bhansali", "Maya - Sunil Sa Dhariwal", "Meenakshi (Parshad) - Prashant Sa Kothari", "Supriya - Rahul Sa Dhariwal", "Pragy - Vyoum Kothari"]],
+  ["Awaiting for Your Presence", ["Arsh, Arya Surana", "Niyati, Naitik Abani"]],
+  ["Twinkling Stars", ["Trisha, Arth, Yesha, Charvik, Hiyaan"]]
+];
+$("#famList").innerHTML = FAMILY.map(([h, rows], i) => `<h4${i ? "" : ' style="margin-top:0"'}>${h}</h4>${rows.map(r => `<p>${r}</p>`).join("")}`).join("");
+
+/* ---------- countdown to the wedding day (3 Jan 2027, IST) ---------- */
+const TARGET = new Date("2027-01-03T00:00:00+05:30").getTime();
+const pad = n => String(n).padStart(2, "0");
+const tick = () => {
+  let s = Math.max(0, Math.floor((TARGET - Date.now()) / 1000));
+  $("#cdD").textContent = pad(Math.floor(s / 86400)); s %= 86400;
+  $("#cdH").textContent = pad(Math.floor(s / 3600)); s %= 3600;
+  $("#cdM").textContent = pad(Math.floor(s / 60));
+  $("#cdS").textContent = pad(s % 60);
+  if (TARGET <= Date.now()) $("#journey").textContent = "The big day is here. Thank you for celebrating with us.";
+};
+tick(); setInterval(tick, 1000);
+
+/* ---------- reveal on scroll ---------- */
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .12 });
+$$(".reveal").forEach(el => io.observe(el));
+
+/* ---------- candle-light glow (soft golden lights drifting up) ---------- */
+const bk = $("#bokeh"), bc = bk.getContext("2d");
+let W = 0, H = 0, lights = [];
+function sizeAll(){ W = innerWidth; H = innerHeight; for (const c of [bk, pv]) { c.width = W * DPR; c.height = H * DPR; c.getContext("2d").setTransform(DPR, 0, 0, DPR, 0, 0); } }
+const mkLight = () => ({ x: Math.random() * W, y: Math.random() * H, r: 2 + Math.random() * 9, vy: .08 + Math.random() * .25, ph: Math.random() * 6.28, sp: .02 + Math.random() * .04, hue: Math.random() < .25 ? "255,120,80" : "255,190,100" });
+
+/* ---------- rose petals: shower on opening and whenever you scroll down ---------- */
+const pv = $("#petals"), pc = pv.getContext("2d");
+let petals = [];
+const REDS = [["#5c0710","#a3121f","#d8323e"], ["#6b0a14","#b5182a","#e2444f"], ["#4a050c","#8e1621","#c42a35"]];
+const mkPetal = (y) => ({ x: Math.random() * W, y: y ?? -20 - Math.random() * 60, s: 4.5 + Math.random() * 4.5, vy: 1 + Math.random() * 1.4, vx: (Math.random() - .5) * .6, sw: Math.random() * 6.28, sp: .015 + Math.random() * .025, rot: Math.random() * 6.28, vr: (Math.random() - .5) * .05, flip: Math.random() * 6.28, fs: .03 + Math.random() * .05, c: REDS[Math.floor(Math.random() * 3)] });
+function drawPetal(p){
+  pc.save(); pc.translate(p.x, p.y); pc.rotate(p.rot); pc.scale(Math.max(.18, Math.abs(Math.cos(p.flip))), 1);
+  const s = p.s, g = pc.createLinearGradient(0, -s, 0, s);
+  g.addColorStop(0, p.c[2]); g.addColorStop(.55, p.c[1]); g.addColorStop(1, p.c[0]);
+  pc.fillStyle = g;
+  pc.beginPath(); pc.moveTo(0, s); pc.bezierCurveTo(-s * 1.05, s * .35, -s * .85, -s * .95, 0, -s * .7); pc.bezierCurveTo(s * .85, -s * .95, s * 1.05, s * .35, 0, s); pc.fill();
+  pc.strokeStyle = "rgba(40,0,5,.35)"; pc.lineWidth = .6; pc.beginPath(); pc.moveTo(0, s * .9); pc.quadraticCurveTo(s * .08, 0, 0, -s * .55); pc.stroke();
+  pc.fillStyle = "rgba(255,200,200,.18)"; pc.beginPath(); pc.ellipse(-s * .28, -s * .2, s * .22, s * .45, -.3, 0, 6.28); pc.fill();
+  pc.restore();
+}
+let running = false;
+function loop(){
+  if (!running) return;
+  bc.clearRect(0, 0, W, H);
+  for (const l of lights) {
+    l.y -= l.vy; l.ph += l.sp; if (l.y < -20) { l.y = H + 20; l.x = Math.random() * W; }
+    const a = .18 + .16 * Math.sin(l.ph) + .06 * Math.sin(l.ph * 3.7);
+    const g = bc.createRadialGradient(l.x, l.y, 0, l.x, l.y, l.r * 3);
+    g.addColorStop(0, `rgba(${l.hue},${a + .25})`); g.addColorStop(.35, `rgba(${l.hue},${a})`); g.addColorStop(1, `rgba(${l.hue},0)`);
+    bc.fillStyle = g; bc.beginPath(); bc.arc(l.x, l.y, l.r * 3, 0, 6.28); bc.fill();
+  }
+  pc.clearRect(0, 0, W, H);
+  petals = petals.filter(p => p.y < H + 40);
+  for (const p of petals) { p.sw += p.sp; p.flip += p.fs; p.rot += p.vr; p.y += p.vy; p.x += p.vx + Math.sin(p.sw) * .8; drawPetal(p); }
+  while (petals.length < 6) petals.push(mkPetal());
+  requestAnimationFrame(loop);
+}
+function startFx(){ if (reduced) return; sizeAll(); lights = []; if (!running) { running = true; requestAnimationFrame(loop); } }
+const shower = n => { if (reduced) return; for (let i = 0; i < n && petals.length < 110; i++) petals.push(mkPetal(-20 - Math.random() * 160)); };
+let lastY = scrollY, acc = 0;
+addEventListener("scroll", () => { const d = scrollY - lastY; lastY = scrollY; if (d > 0) { acc += d; const n = Math.floor(acc / 30); if (n) { shower(Math.min(n, 6)); acc -= n * 30; } } }, { passive: true });
+addEventListener("resize", () => { if (running) sizeAll(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) running = false; else if (opened && !reduced && !running) { running = true; requestAnimationFrame(loop); } });
+
+/* ---------- scratch hearts ---------- */
+$$(".heart canvas").forEach(c => {
+  const x = c.getContext("2d");
+  c.width = 100 * DPR; c.height = 92 * DPR; x.scale(DPR, DPR);
+  const g = x.createLinearGradient(0, 0, 100, 92); g.addColorStop(0, "#f6dc95"); g.addColorStop(.4, "#c9963f"); g.addColorStop(.65, "#f0cf82"); g.addColorStop(1, "#9c6b22");
+  x.fillStyle = g; x.fillRect(0, 0, 100, 92);
+  x.fillStyle = "rgba(255,255,255,.35)"; for (let i = 0; i < 80; i++) x.fillRect(Math.random() * 100, Math.random() * 92, 1.1, 1.1);
+  x.fillStyle = "#fff"; x.font = "600 10px Cinzel, serif"; x.textAlign = "center"; x.fillText("SCRATCH", 50, 44);
+  x.globalCompositeOperation = "destination-out";
+  let down = false, last = null, done = false, n = 0;
+  const pos = e => { const r = c.getBoundingClientRect(); return [(e.clientX - r.left) * 100 / r.width, (e.clientY - r.top) * 92 / r.height]; };
+  const check = () => { if (done) return; const a = x.getImageData(0, 0, c.width, c.height).data; let k = 0, t = 0; for (let i = 3; i < a.length; i += 32) { t++; if (a[i] === 0) k++; } if (k / t > .45) { done = true; c.classList.add("done"); shower(14); } };
+  const draw = p => { x.lineWidth = 20; x.lineCap = "round"; x.beginPath(); x.moveTo(...(last || p)); x.lineTo(...p); x.stroke(); last = p; if (++n % 6 === 0) check(); };
+  c.addEventListener("pointerdown", e => { down = true; last = null; c.setPointerCapture(e.pointerId); draw(pos(e)); });
+  c.addEventListener("pointermove", e => { if (down || e.buttons === 1) draw(pos(e)); else last = null; });
+  c.addEventListener("pointerup", () => { down = false; check(); });
+  c.addEventListener("pointercancel", () => { down = false; });
+});
+
+/* ---------- music: plays music.mp3 if added, otherwise a soft drone and bells ---------- */
+let ctx = null, master = null, bellTimer = null, droneTimer = null, mode = null;
+const audio = new Audio("music.mp3"); audio.loop = true; audio.volume = .55;
+function pluck(f, t, dur, vol, type) {
+  const o = ctx.createOscillator(), g = ctx.createGain(), lp = ctx.createBiquadFilter();
+  o.type = type; o.frequency.value = f; lp.type = "lowpass"; lp.frequency.value = type === "sine" ? 4000 : 1400;
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
+  o.connect(lp); lp.connect(g); g.connect(master); o.start(t); o.stop(t + dur + .05);
+}
+function startSynth() {
+  if (!ctx) return;
+  if (!master) { master = ctx.createGain(); master.gain.value = .16; master.connect(ctx.destination); }
+  ctx.resume();
+  const SA = 138.6, seq = [SA * .75, SA * 2, SA * 2, SA]; let k = 0;
+  clearInterval(droneTimer); clearInterval(bellTimer);
+  droneTimer = setInterval(() => { pluck(seq[k % 4], ctx.currentTime, 3.2, .35, "sawtooth"); k++; }, 900);
+  const scale = [1, 9 / 8, 5 / 4, 3 / 2, 5 / 3, 2, 9 / 4]; let step = 2;
+  bellTimer = setInterval(() => {
+    if (Math.random() < .3) return;
+    step = Math.max(0, Math.min(scale.length - 1, step + [-2, -1, -1, 1, 1, 2][Math.floor(Math.random() * 6)]));
+    pluck(SA * 2 * scale[step], ctx.currentTime, 2.4, .22, "sine");
+    pluck(SA * 4 * scale[step], ctx.currentTime, 1.2, .04, "sine");
+  }, 1100);
+}
+function stopSynth() { clearInterval(droneTimer); clearInterval(bellTimer); }
+function playMusic() {
+  try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); ctx.resume(); } catch (e) {}
+  if (mode === "synth") { startSynth(); return; }
+  audio.play().then(() => { mode = "file"; }).catch(() => { mode = "synth"; startSynth(); });
+}
+function pauseMusic() { if (mode === "file") audio.pause(); else stopSynth(); }
+const mBtn = $("#musicBtn");
+mBtn.addEventListener("click", () => {
+  const on = mBtn.getAttribute("aria-pressed") === "true";
+  if (on) pauseMusic(); else playMusic();
+  mBtn.setAttribute("aria-pressed", String(!on));
+  mBtn.setAttribute("aria-label", on ? "Music off. Tap to play." : "Music on. Tap to mute.");
+});
+
+/* ---------- keep script headings on one line ---------- */
+function fitAll(){
+  $$(".heading,.evc h3,.inv .ev").forEach(el => {
+    el.style.fontSize = "";
+    const box = el.clientWidth - 6, r = document.createRange(); r.selectNodeContents(el);
+    let fs = parseFloat(getComputedStyle(el).fontSize);
+    while (r.getBoundingClientRect().width > box && fs > 24) { fs -= 1; el.style.fontSize = fs + "px"; }
+  });
+}
+document.fonts.ready.then(fitAll); addEventListener("resize", fitAll);
+setTimeout(fitAll, 1500);
+
+/* ---------- open the envelope ---------- */
+let opened = false;
+function openInvite(){
+  if (opened) return; opened = true;
+  const gate = $("#gate");
+  playMusic();
+  gate.classList.add("opening");
+  const t = reduced ? 0 : 1250;
+  setTimeout(() => $("#flash").classList.add("go"), t);
+  setTimeout(() => {
+    gate.classList.add("gone"); document.body.classList.remove("locked"); scrollTo(0, 0); lastY = 0;
+    mBtn.classList.add("show"); startFx(); shower(40);
+  }, reduced ? 0 : t + 650);
+  setTimeout(() => { gate.hidden = true; $("#flash").hidden = true; }, reduced ? 50 : t + 2200);
+}
+$("#seal").addEventListener("click", openInvite);
+$("#openBtn").addEventListener("click", openInvite);
+}
+</script>
+</body>
+</html>
